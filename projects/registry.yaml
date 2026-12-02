@@ -1,0 +1,18 @@
+version: 1
+
+projects:
+  - id: ai-assistant
+    label: AI 助手
+    path: /Users/zhouyijun/Desktop/qimao-web/ai-assistant
+    codex_project_id: f2160f4a-8e93-4c8e-ab44-96ee6c57100a
+    purpose: 个人智能体工作流控制仓库
+    instructions: AGENTS.md
+
+  - id: cutsoft
+    label: CutSoft
+    path: /Users/zhouyijun/Desktop/qimao-web/cutsoft
+    codex_project_id: dcf1a244-56f8-415c-a26f-0ed5d92da095
+    purpose: macOS 视频标记与剪辑应用
+    instructions: AGENTS.md
+    routing_notes: projects/cutsoft.md
+
